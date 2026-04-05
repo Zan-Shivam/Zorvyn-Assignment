@@ -1,0 +1,15 @@
+# Database
+finance.db
+
+# PDF and temporary files
+Assignment.pdf
+assignment_text.txt
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.vscode/
+.idea/
